@@ -5,7 +5,7 @@
 [submodule "harmorust"]
 	path = harmorust
 	url = https://github.com/NebilI/harmony-rs
-	branch = v0.1.0
+	branch = v0.1.1
 	subdir = r/harmorust
 [submodule "seurust"]
 	path = seurust
